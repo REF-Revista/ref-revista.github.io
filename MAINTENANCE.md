@@ -21,3 +21,6 @@ The English page is an initial overview, not a complete bilingual edition. Confi
 ## Article images and charts
 Use optional front matter fields cover (local image path), cover_alt, cover_credit (author, date, licence), cover_source (original URL). Obtain permission or use openly licensed photographs; preserve attribution. Homepage photos currently load from Wikimedia Commons and depend on external availability.
 For charts, add a charts list in article front matter. Each entry needs title, unit, labels (array of periods), values (equal-length numeric array), caption, source and source_url. Use verified observations only; do not replace missing values with zero. The article layout renders a bar chart and an accessible data table. Negative values are supported. Add multiple entries for multiple figures. No external chart library is required. Use Markdown figures for additional chart types or photographs with source and licence captions.
+
+## Editorial pillars
+Set `pilar: eventos`, `pilar: analise` or `pilar: contribuicoes` in post front matter to list the article in its editorial section. All posts remain in Publicações. Link related articles using their permalinks.
