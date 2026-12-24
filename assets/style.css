@@ -6,3 +6,7 @@ header::after{content:"";display:block;width:min(240px,65%);height:9px;margin:22
 .hero{position:relative;border-left:0;border-top:0;padding-top:clamp(28px,5vw,50px)}
 .hero::before{content:"";position:absolute;inset:0 0 auto;height:12px;background:var(--gb-stripe)}
 footer{border-top:0;position:relative}footer::before{content:"";position:absolute;inset:0 0 auto;height:9px;background:var(--gb-stripe)}
+
+/* REF colour accents inspired by the supplied palette; national stripes unchanged. */
+:root{--ref-sky:#38b8df;--ref-leaf:#69b545;--ref-ink:#12382f;--ref-pale:#e8f7fc}
+body{background:#fff}header{background:linear-gradient(180deg,#e8f7fc 0%,#fff 100%)}nav{background:#f0f8eb;border-block-color:#69b545}nav a[aria-current]{border-bottom-color:var(--ref-leaf)}.hero{background:var(--ref-pale);border-bottom:3px solid var(--ref-sky)}.cards article{border-top:4px solid var(--ref-leaf);background:#fff}.cards article:nth-child(even){border-top-color:var(--ref-sky)}h2{border-bottom-color:var(--ref-leaf)}.cta{background:var(--ref-ink);border-bottom:3px solid var(--ref-leaf)}.eyebrow{color:#355e35}
