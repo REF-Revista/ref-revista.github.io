@@ -13,8 +13,6 @@ Promover o conhecimento económico e financeiro, o pensamento crítico e a inves
 
 ## Filosofia editorial
 
-**Eventos | Análise | Contribuições**
-
 A REF estabelece uma ligação entre os acontecimentos da realidade económica, a investigação científica e a contribuição intelectual. A sua missão consiste não apenas em documentar acontecimentos relevantes, mas também em compreender as suas causas, mecanismos de transmissão e implicações para a sociedade.
 
 - **Eventos:** identificar, observar e documentar acontecimentos históricos e contemporâneos de relevância económica e financeira.
