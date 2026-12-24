@@ -1,0 +1,6 @@
+---
+layout: default
+title: Publicações
+permalink: /publicacoes/
+---
+<h1>Publicações</h1><p>Artigos e documentos de trabalho. O estado editorial será identificado individualmente.</p><label for="filter">Pesquisar publicações</label> <input id="filter" type="search" placeholder="Título ou autor"><div id="papers">{% for post in site.posts %}<article><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.author | escape }} · {{ post.date | date: "%d/%m/%Y" }}</p><p>{{ post.excerpt | strip_html | truncate: 240 }}</p></article>{% else %}<p>Volume inaugural em preparação. Ainda não existem artigos publicados.</p>{% endfor %}</div><script>document.getElementById('filter').addEventListener('input',function(){const q=this.value.toLocaleLowerCase();document.querySelectorAll('#papers article').forEach(a=>a.hidden=!a.textContent.toLocaleLowerCase().includes(q));});</script>
