@@ -1,5 +1,11 @@
 - title: Início
   url: /
+- title: Eventos
+  url: /eventos/
+- title: Análise
+  url: /analise/
+- title: Contribuições
+  url: /contribuicoes/
 - title: Investigação
   url: /investigacao/
 - title: Arquivo histórico
@@ -10,8 +16,6 @@
   url: /dados/
 - title: Documentação
   url: /documentacao/
-- title: Análise
-  url: /analise/
 - title: Submissões
   url: /submissoes/
 - title: Sobre
