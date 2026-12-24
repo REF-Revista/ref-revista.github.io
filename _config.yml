@@ -1,0 +1,13 @@
+title: Revista da Economia e Finanças
+description: Investigação económica e financeira independente
+url: "https://ref-revista.github.io"
+baseurl: ""
+lang: pt-PT
+markdown: kramdown
+permalink: /publicacoes/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
