@@ -18,4 +18,3 @@ Os estudos examinarão a relevância dos acontecimentos para a produção, o emp
 
 Publicações em preparação.
 
-[Eventos]({{ '/eventos/' | relative_url }}) · [Contribuições]({{ '/contribuicoes/' | relative_url }})
