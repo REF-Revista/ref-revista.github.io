@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="paper"><p class="eyebrow">{{ page.category | default: "Investigação" }}</p><h1>{{ page.title }}</h1><p>{{ page.author | escape }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time></p><p>Estado editorial: {{ page.status | default: "Não especificado" }}</p>{{ content }}{% if page.pdf %}<a class="cta" href="{{ page.pdf | relative_url }}">PDF</a>{% endif %}</article>
